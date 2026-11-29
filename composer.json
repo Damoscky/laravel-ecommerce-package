@@ -2,6 +2,7 @@
 	"name": "damoscky/ecommerce",
 	"description": "Adds the ecommerce package to package.app",
 	"type": "library",
+	"license": "MIT",
 	"authors": [
 		{
 			"name": "Damilola Akinwunmi",

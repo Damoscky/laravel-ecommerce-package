@@ -31,32 +31,23 @@ Bundled dependencies (installed automatically):
 
 ## Installation
 
-This package is **not published on Packagist** — install it from its Git repository.
+This package is published on [Packagist](https://packagist.org/packages/damoscky/ecommerce).
 
-### 1. Add the repository to your app's `composer.json`
-
-```json
-"repositories": [
-    {
-        "type": "vcs",
-        "url": "git@github.com:Damoscky/laravel-ecommerce-package.git"
-    }
-]
-```
-
-### 2. Require the package
+### 1. Require the package
 
 ```bash
-composer require damoscky/ecommerce:dev-review
+composer require damoscky/ecommerce
 ```
 
-> Replace `dev-review` with the branch or tagged version you want to install.
+> Installing a tagged release requires the package to have at least one Git tag (e.g.
+> `v1.0.0`). Until a stable version is tagged, install the development branch with
+> `composer require damoscky/ecommerce:dev-review`.
 
 The `EcommerceServiceProvider` is registered automatically through Laravel's package
 discovery (`extra.laravel.providers` in the package's `composer.json`) — no manual
 registration needed.
 
-### 3. Set up JWT authentication
+### 2. Set up JWT authentication
 
 ```bash
 php artisan vendor:publish --provider="Tymon\JWTAuth\Providers\LaravelServiceProvider"
@@ -74,7 +65,7 @@ Point the `api` guard at the JWT driver in `config/auth.php`:
 ],
 ```
 
-### 4. Register the middleware aliases
+### 3. Register the middleware aliases
 
 The package's route groups use these aliases — register them in your app's HTTP kernel
 (`app/Http/Kernel.php`, in `$middlewareAliases` / `$routeMiddleware`):
@@ -94,7 +85,7 @@ protected $middlewareAliases = [
 ];
 ```
 
-### 5. Run the migrations
+### 4. Run the migrations
 
 The package ships 28 migrations and loads them automatically, so they run with your normal
 migrate command:
@@ -103,7 +94,7 @@ migrate command:
 php artisan migrate
 ```
 
-### 6. Seed roles, permissions and base data (optional but recommended)
+### 5. Seed roles, permissions and base data (optional but recommended)
 
 ```bash
 php artisan db:seed --class="Damoscky\Ecommerce\Database\Seeders\EcommerceRoleSeeder"
@@ -183,7 +174,8 @@ This package was renamed from `sbscphp/ecommerce` (namespace `SbscPackage\Ecomme
 you were using the old package, update your application accordingly:
 
 - `composer require sbscphp/ecommerce` → `composer require damoscky/ecommerce`
-- Update the VCS `repositories` URL to the new repository.
+- If you installed the old package from a VCS `repositories` entry, remove it — the package
+  now resolves directly from Packagist.
 - Replace any imports of `SbscPackage\Ecommerce\...` with `Damoscky\Ecommerce\...`.
 
 The service provider is auto-discovered, so no change is needed if you relied on package
