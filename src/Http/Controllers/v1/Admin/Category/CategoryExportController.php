@@ -1,15 +1,15 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Category;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Category;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Facades\DB;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Exports\CategoriesReportExport;
-use SbscPackage\Ecommerce\Models\Category;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\CategoriesReportExport;
+use Damoscky\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Support\Carbon;
 
 class CategoryExportController extends BaseController

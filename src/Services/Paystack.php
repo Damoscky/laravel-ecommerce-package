@@ -4,10 +4,10 @@
  * (c) Akinwunmi Damilola <akinwunmi.damilola@yahoo.com>
  */
 
-namespace SbscPackage\Ecommerce\Services;
+namespace Damoscky\Ecommerce\Services;
 
 use GuzzleHttp\Client;
-use SbscPackage\Ecommerce\Services\TransRef;
+use Damoscky\Ecommerce\Services\TransRef;
 use Exception;
 
 class Paystack

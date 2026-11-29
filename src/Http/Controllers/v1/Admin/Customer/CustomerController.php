@@ -1,22 +1,22 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Customer;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Customer;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Exports\CustomerReportExport;
+use Damoscky\Ecommerce\Exports\CustomerReportExport;
 use Illuminate\Support\Facades\Validator;
 use Session;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
 
 class CustomerController extends BaseController
 {

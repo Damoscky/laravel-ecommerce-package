@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Order;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Order;
 
 use Illuminate\Routing\Controller as BaseController;
 use App\Models\AuditLog;
@@ -8,20 +8,20 @@ use Illuminate\Http\Request;
 use Carbon\Carbon;
 use DB, Validator;
 
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Exports\OrderExportReport;
-use SbscPackage\Ecommerce\Exports\RecurringOrderExportReport;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\OrderExportReport;
+use Damoscky\Ecommerce\Exports\RecurringOrderExportReport;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Interfaces\ProductStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Interfaces\ProductStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
 use App\Models\User;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Interfaces\GeneralStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
-use SbscPackage\Ecommerce\Models\EcommerceProductSubscription;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Interfaces\GeneralStatusInterface;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Models\EcommerceProductSubscription;
 
 class OrderController extends BaseController
 {

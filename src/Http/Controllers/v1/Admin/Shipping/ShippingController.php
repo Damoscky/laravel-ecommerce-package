@@ -1,14 +1,14 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Shipping;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Shipping;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Models\ShippingSettings;
-use SbscPackage\Ecommerce\Models\ShippingZone;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\ShippingSettings;
+use Damoscky\Ecommerce\Models\ShippingZone;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;

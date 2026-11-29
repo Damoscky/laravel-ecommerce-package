@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Models;
+namespace Damoscky\Ecommerce\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -30,8 +30,8 @@ class EcommerceComplaint extends Model
 
     public function ecommerceComplaintsSupport()
     {
-        if (class_exists("\SbscPackage\Crm\Models\EcommerceComplaintsSupport")) {
-            return $this->belongsTo(\SbscPackage\Crm\Models\EcommerceComplaintsSupport::class, "ecommerce_complaint_id");
+        if (class_exists("\Damoscky\Crm\Models\EcommerceComplaintsSupport")) {
+            return $this->belongsTo(\Damoscky\Crm\Models\EcommerceComplaintsSupport::class, "ecommerce_complaint_id");
         }
         return null;
     }

@@ -1,41 +1,41 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Customer;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Customer;
 
-use SbscPackage\Ecommerce\Models\EcommerceBillingDetails;
-use SbscPackage\Ecommerce\Models\EcommerceShippingAddress;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Models\Card;
+use Damoscky\Ecommerce\Models\EcommerceBillingDetails;
+use Damoscky\Ecommerce\Models\EcommerceShippingAddress;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Models\Card;
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\EcommerceUserShipping;
-use SbscPackage\Ecommerce\Models\EcommerceUserBilling;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\EcommerceUserShipping;
+use Damoscky\Ecommerce\Models\EcommerceUserBilling;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
-use SbscPackage\Ecommerce\Models\Category;
-use SbscPackage\Ecommerce\Models\EcommerceCart;
-use SbscPackage\Ecommerce\Services\Paystack;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Models\EcommerceCart;
+use Damoscky\Ecommerce\Services\Paystack;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
 use Illuminate\Support\Facades\Notification;
-use SbscPackage\Ecommerce\Notifications\VendorOrderNotification;
-use SbscPackage\Ecommerce\Notifications\CustomerOrderNotification;
+use Damoscky\Ecommerce\Notifications\VendorOrderNotification;
+use Damoscky\Ecommerce\Notifications\CustomerOrderNotification;
 use Illuminate\Support\Facades\Validator;
 use Hash, DB;
 use Carbon\Carbon;
-use SbscPackage\Ecommerce\Interfaces\GeneralStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\PaymentStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceCard;
-use SbscPackage\Ecommerce\Models\EcommerceComplaint;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Models\EcommerceProductSubscription;
-use SbscPackage\Ecommerce\Models\EcommerceTransaction;
-use SbscPackage\Ecommerce\Models\ShippingZone;
-use SbscPackage\Ecommerce\Services\Transactions\Transactions;
+use Damoscky\Ecommerce\Interfaces\GeneralStatusInterface;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Interfaces\PaymentStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceCard;
+use Damoscky\Ecommerce\Models\EcommerceComplaint;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceProductSubscription;
+use Damoscky\Ecommerce\Models\EcommerceTransaction;
+use Damoscky\Ecommerce\Models\ShippingZone;
+use Damoscky\Ecommerce\Services\Transactions\Transactions;
 
 class OrderController extends BaseController
 {

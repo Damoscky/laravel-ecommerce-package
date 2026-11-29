@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Models;
+namespace Damoscky\Ecommerce\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;

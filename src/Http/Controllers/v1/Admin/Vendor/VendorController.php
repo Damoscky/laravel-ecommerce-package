@@ -1,15 +1,15 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\SubCategory;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\SubCategory;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use Maatwebsite\Excel\Facades;
 use Illuminate\Support\Carbon;
 use DB;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Support\Facades\Validator;
 use Maatwebsite\Excel\Facades\Excel;
 use Illuminate\Support\Str;

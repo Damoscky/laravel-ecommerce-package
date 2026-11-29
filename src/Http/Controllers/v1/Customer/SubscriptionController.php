@@ -1,23 +1,23 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Customer;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Customer;
 use Illuminate\Support\Facades\Validator;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
-use SbscPackage\Ecommerce\Models\EcommerceProductSubscription;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Models\EcommerceProductSubscription;
 use Illuminate\Support\Facades\Notification;
-use SbscPackage\Ecommerce\Notifications\CustomerSubscriptionNotification;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Notifications\CustomerSubscriptionNotification;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
 use Illuminate\Routing\Controller as BaseController;
-use SbscPackage\Ecommerce\Services\Paystack;
+use Damoscky\Ecommerce\Services\Paystack;
 use Carbon\Carbon;
-use SbscPackage\Ecommerce\Interfaces\GeneralStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\UserStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceCard;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Interfaces\GeneralStatusInterface;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Interfaces\UserStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceCard;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
 
 class SubscriptionController extends BaseController
 {

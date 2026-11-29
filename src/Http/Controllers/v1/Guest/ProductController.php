@@ -1,25 +1,25 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Guest;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Guest;
 
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\Region;
-use SbscPackage\Ecommerce\Models\State;
-use SbscPackage\Ecommerce\Models\Zone;
-use SbscPackage\Ecommerce\Models\Country;
-use SbscPackage\Ecommerce\Models\EcommerceUserShipping;
-use SbscPackage\Ecommerce\Models\EcommerceUserBilling;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\Region;
+use Damoscky\Ecommerce\Models\State;
+use Damoscky\Ecommerce\Models\Zone;
+use Damoscky\Ecommerce\Models\Country;
+use Damoscky\Ecommerce\Models\EcommerceUserShipping;
+use Damoscky\Ecommerce\Models\EcommerceUserBilling;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
-use SbscPackage\Ecommerce\Models\Category;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
-use SbscPackage\Ecommerce\Models\SubCategory;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Models\SubCategory;
 use Validator, Hash, DB;
 
 class ProductController extends BaseController

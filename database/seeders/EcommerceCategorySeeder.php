@@ -1,12 +1,12 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Database\Seeders;
+namespace Damoscky\Ecommerce\Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Str;
-use SbscPackage\Ecommerce\Interfaces\UserStatusInterface;
+use Damoscky\Ecommerce\Interfaces\UserStatusInterface;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Models\Category;
 
 class EcommerceCategorySeeder extends Seeder
 {

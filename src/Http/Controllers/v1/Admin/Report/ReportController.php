@@ -1,32 +1,32 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Report;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Report;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use Maatwebsite\Excel\Facades;
 use DB;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Support\Facades\Validator;
-use SbscPackage\Ecommerce\Exports\SubCategoriesReportExport;
+use Damoscky\Ecommerce\Exports\SubCategoriesReportExport;
 use Maatwebsite\Excel\Facades\Excel;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
-use SbscPackage\Ecommerce\Interfaces\ProductStatusInterface;
-use SbscPackage\Ecommerce\Exports\OrderExportReport;
-use SbscPackage\Ecommerce\Exports\ProductReportExport;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Exports\CustomerReportExport;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Interfaces\ProductStatusInterface;
+use Damoscky\Ecommerce\Exports\OrderExportReport;
+use Damoscky\Ecommerce\Exports\ProductReportExport;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Exports\CustomerReportExport;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
 use App\Models\User;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
 use Carbon\Carbon;
-use SbscPackage\Ecommerce\Exports\NewsLetterReportExport;
-use SbscPackage\Ecommerce\Models\EcommerceNewsletterSubscriber;
+use Damoscky\Ecommerce\Exports\NewsLetterReportExport;
+use Damoscky\Ecommerce\Models\EcommerceNewsletterSubscriber;
 
 class ReportController extends BaseController
 {

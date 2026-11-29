@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Interfaces;
+namespace Damoscky\Ecommerce\Interfaces;
 
 interface UserStatusInterface {
     const ACTIVE = 1;

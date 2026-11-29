@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Middleware;
+namespace Damoscky\Ecommerce\Http\Middleware;
 
 use Closure;
 

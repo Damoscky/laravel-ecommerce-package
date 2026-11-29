@@ -6,7 +6,7 @@
  * (c) Prosper Otemuyiwa <prosperotemuyiwa@gmail.com>
  */
 
-namespace SbscPackage\Ecommerce\Services;
+namespace Damoscky\Ecommerce\Services;
 
 class TransRef
 {

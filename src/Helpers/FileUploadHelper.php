@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Helpers;
+namespace Damoscky\Ecommerce\Helpers;
 
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;

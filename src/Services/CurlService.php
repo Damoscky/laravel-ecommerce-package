@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Services;
+namespace Damoscky\Ecommerce\Services;
 
 use GuzzleHttp\Client;
 use Illuminate\Support\Facades\Log;

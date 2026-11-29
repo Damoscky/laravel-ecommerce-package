@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Helpers;
+namespace Damoscky\Ecommerce\Helpers;
 use Jenssegers\Agent\Facades\Agent;
 
 use App\Models\AuditLog;
@@ -19,7 +19,7 @@ class ProcessAuditLog {
                 'log_name' => $dataToLog['log_name'],
                 'action' => $dataToLog['action'],
                 'ip_address' => request()->ip(),
-                'package_type' => "SbscPackage\Ecommerce",
+                'package_type' => "Damoscky\Ecommerce",
                 'description' => $dataToLog['description']
             ]);
         }
