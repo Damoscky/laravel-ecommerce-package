@@ -1,14 +1,14 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Vendor;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Vendor;
 
 use App\Models\User;
 use Illuminate\Support\Str;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Interfaces\RoleInterface;
-use SbscPackage\Ecommerce\Notifications\PendingVendorNotification;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Interfaces\RoleInterface;
+use Damoscky\Ecommerce\Notifications\PendingVendorNotification;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Support\Facades\Hash;
@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Validator;
 use Notification;
 use Carbon\Carbon;
-use SbscPackage\Ecommerce\Models\EcommerceVendor;
+use Damoscky\Ecommerce\Models\EcommerceVendor;
 
 class RegisterController extends BaseController
 {

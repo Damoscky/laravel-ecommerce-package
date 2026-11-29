@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce;
+namespace Damoscky\Ecommerce;
 
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\Route;

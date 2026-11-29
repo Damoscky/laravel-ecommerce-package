@@ -1,18 +1,18 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Guest;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Guest;
 
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Models\EcommerceNewsletterSubscriber;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\EcommerceNewsletterSubscriber;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Facades\Validator;
-use SbscPackage\Ecommerce\Notifications\NewsLetterSubscriptionNotification;
+use Damoscky\Ecommerce\Notifications\NewsLetterSubscriptionNotification;
 
 class SubscriptionController extends BaseController
 {

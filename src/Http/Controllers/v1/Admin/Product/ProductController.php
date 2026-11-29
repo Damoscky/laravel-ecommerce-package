@@ -1,26 +1,26 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Product;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Product;
 
 use Illuminate\Routing\Controller as BaseController;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Http\Requests\CreateProductRequest;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Http\Requests\CreateProductRequest;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Exports\ProductReportExport;
-use SbscPackage\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Exports\ProductReportExport;
+use Damoscky\Ecommerce\Models\Category;
 use Illuminate\Support\Facades\Validator;
-use SbscPackage\Ecommerce\Services\Paystack;
+use Damoscky\Ecommerce\Services\Paystack;
 use Session;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Interfaces\ProductStatusInterface;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Models\EcommerceVendor;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Interfaces\ProductStatusInterface;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceVendor;
 
 class ProductController extends BaseController
 {

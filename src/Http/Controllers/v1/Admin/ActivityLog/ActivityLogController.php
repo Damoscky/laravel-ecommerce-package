@@ -1,14 +1,14 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\ActivityLog;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\ActivityLog;
 
 use Illuminate\Routing\Controller as BaseController;
 use App\Models\AuditLog;
 use Illuminate\Http\Request;
 use Carbon\Carbon;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Exports\AuditLogsReportExport;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\AuditLogsReportExport;
 use Maatwebsite\Excel\Facades\Excel;
 
 class ActivityLogController extends BaseController
@@ -42,7 +42,7 @@ class ActivityLogController extends BaseController
 
         try {
             
-            $records = AuditLog::with('causer')->where('package_type', 'SbscPackage\Ecommerce')
+            $records = AuditLog::with('causer')->where('package_type', 'Damoscky\Ecommerce')
                 ->when($nameSearchParam, function ($query, $nameSearchParam) use ($request) {
                     return $query->whereHas('causer', function ($query) use ($nameSearchParam) {
                         return $query->where('firstname', 'LIKE', '%' . $nameSearchParam . '%');
@@ -79,7 +79,7 @@ class ActivityLogController extends BaseController
 
     public function show($id)
     {
-        $records = AuditLog::with('causer')->where('package_type', 'SbscPackage\Ecommerce')->where('id', $id)->first();
+        $records = AuditLog::with('causer')->where('package_type', 'Damoscky\Ecommerce')->where('id', $id)->first();
 
         if(is_null($records)){
             return JsonResponser::send(true, 'Record not found', [], 400);

@@ -1,22 +1,22 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Banner;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Banner;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Models\Category;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Support\Facades\DB;
-use SbscPackage\Ecommerce\Exports\CategoriesReportExport;
+use Damoscky\Ecommerce\Exports\CategoriesReportExport;
 use Maatwebsite\Excel\Facades\Excel;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
-use SbscPackage\Ecommerce\Models\EcommerceBanner;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Models\EcommerceBanner;
 use Session;
 
 class BannerController extends BaseController

@@ -1,17 +1,17 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\ShippingAndLogistics;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\ShippingAndLogistics;
 
-use SbscPackage\Ecommerce\Exports\ShippingOrderReportExport;
-use SbscPackage\Ecommerce\Exports\LogisticOrderReportExport;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Interfaces\PaymentStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-// use SbscPackage\Ecommerce\Models\EcommerceOrderLogistics;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\ShippingOrderReportExport;
+use Damoscky\Ecommerce\Exports\LogisticOrderReportExport;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Interfaces\PaymentStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+// use Damoscky\Ecommerce\Models\EcommerceOrderLogistics;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Routing\Controller as BaseController;
 use Carbon\Carbon;
 use Illuminate\Http\Request;

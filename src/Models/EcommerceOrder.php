@@ -1,11 +1,11 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Models;
+namespace Damoscky\Ecommerce\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use App\Models\User;
-use SbscPackage\Ecommerce\Services\Transactions\Transactions;
+use Damoscky\Ecommerce\Services\Transactions\Transactions;
 
 class EcommerceOrder extends Model
 {

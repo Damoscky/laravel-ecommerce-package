@@ -1,8 +1,8 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Services\Transactions;
+namespace Damoscky\Ecommerce\Services\Transactions;
 
-use SbscPackage\Ecommerce\Models\EcommerceTransaction;
+use Damoscky\Ecommerce\Models\EcommerceTransaction;
 
 class Transactions
 {

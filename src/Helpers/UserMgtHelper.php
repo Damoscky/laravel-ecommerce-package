@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Helpers;
+namespace Damoscky\Ecommerce\Helpers;
 
 use Auth;
 use Illuminate\Support\Facades\DB;

@@ -1,14 +1,14 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\ShippingAndLogistics;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\ShippingAndLogistics;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Exports\LogisticsCompanyReportExport;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Models\LogisticsCompany;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\LogisticsCompanyReportExport;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\LogisticsCompany;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Carbon\Carbon;
 use Maatwebsite\Excel\Facades\Excel;
 use Illuminate\Support\Facades\DB;

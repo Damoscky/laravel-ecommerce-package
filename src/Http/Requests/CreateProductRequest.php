@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Requests;
+namespace Damoscky\Ecommerce\Http\Requests;
 
 use Illuminate\Foundation\Http\FormRequest;
 

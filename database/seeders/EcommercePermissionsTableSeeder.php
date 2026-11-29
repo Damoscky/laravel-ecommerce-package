@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Database\Seeders;
+namespace Damoscky\Ecommerce\Database\Seeders;
 
 use Illuminate\Database\Seeder;
 

@@ -1,22 +1,22 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Dashboard;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Dashboard;
 
 use Illuminate\Routing\Controller as BaseController;
 use App\Models\AuditLog;
 use Illuminate\Http\Request;
 use Carbon\Carbon;
 use DB;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Exports\AuditLogsReportExport;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Exports\AuditLogsReportExport;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Interfaces\ProductStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrderDetails;
-use SbscPackage\Ecommerce\Models\EcommerceProduct;
+use Damoscky\Ecommerce\Interfaces\ProductStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrderDetails;
+use Damoscky\Ecommerce\Models\EcommerceProduct;
 use App\Models\User;
-use SbscPackage\Ecommerce\Interfaces\OrderStatusInterface;
-use SbscPackage\Ecommerce\Models\EcommerceOrder;
+use Damoscky\Ecommerce\Interfaces\OrderStatusInterface;
+use Damoscky\Ecommerce\Models\EcommerceOrder;
 
 class DashboardController extends BaseController
 {

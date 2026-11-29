@@ -1,8 +1,8 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Exports;
+namespace Damoscky\Ecommerce\Exports;
 
-use SbscPackage\Ecommerce\Models\Category;
+use Damoscky\Ecommerce\Models\Category;
 use Maatwebsite\Excel\Concerns\FromCollection;
 use Maatwebsite\Excel\Concerns\WithHeadings;
 use Maatwebsite\Excel\Concerns\WithMapping;

@@ -1,17 +1,17 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Customer;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Customer;
 
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\EcommerceUserShipping;
-use SbscPackage\Ecommerce\Models\EcommerceUserBilling;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Models\EcommerceUserShipping;
+use Damoscky\Ecommerce\Models\EcommerceUserBilling;
+use Damoscky\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
 use Validator, Hash, DB;
 
 class ProfileController extends BaseController

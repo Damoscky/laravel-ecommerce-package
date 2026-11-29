@@ -1,22 +1,22 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\SubCategory;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\SubCategory;
 
 use Illuminate\Routing\Controller as BaseController;
-use SbscPackage\Ecommerce\Models\SubCategory;
+use Damoscky\Ecommerce\Models\SubCategory;
 use Illuminate\Http\Request;
 use Maatwebsite\Excel\Facades;
 use Illuminate\Support\Carbon;
 use DB;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Illuminate\Support\Facades\Validator;
-use SbscPackage\Ecommerce\Exports\SubCategoriesReportExport;
+use Damoscky\Ecommerce\Exports\SubCategoriesReportExport;
 use Maatwebsite\Excel\Facades\Excel;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
 
 class SubCategoryController extends BaseController
 {

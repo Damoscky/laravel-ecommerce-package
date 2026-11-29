@@ -1,22 +1,22 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Http\Controllers\v1\Admin\Plan;
+namespace Damoscky\Ecommerce\Http\Controllers\v1\Admin\Plan;
 
 use Illuminate\Routing\Controller as BaseController;
 use Illuminate\Http\Request;
-use SbscPackage\Ecommerce\Helpers\ProcessAuditLog;
-use SbscPackage\Ecommerce\Responser\JsonResponser;
+use Damoscky\Ecommerce\Helpers\ProcessAuditLog;
+use Damoscky\Ecommerce\Responser\JsonResponser;
 use Maatwebsite\Excel\Facades\Excel;
-use SbscPackage\Ecommerce\Exports\PlanReportExport;
-use SbscPackage\Ecommerce\Services\Paystack;
+use Damoscky\Ecommerce\Exports\PlanReportExport;
+use Damoscky\Ecommerce\Services\Paystack;
 use Illuminate\Support\Facades\Validator;
 use Session;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
-use SbscPackage\Ecommerce\Helpers\UserMgtHelper;
-use SbscPackage\Ecommerce\Helpers\FileUploadHelper;
+use Damoscky\Ecommerce\Helpers\UserMgtHelper;
+use Damoscky\Ecommerce\Helpers\FileUploadHelper;
 use App\Models\User;
-use SbscPackage\Ecommerce\Models\EcommercePlan;
+use Damoscky\Ecommerce\Models\EcommercePlan;
 
 class PlanController extends BaseController
 {

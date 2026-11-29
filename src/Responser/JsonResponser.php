@@ -1,6 +1,6 @@
 <?php
 
-namespace SbscPackage\Ecommerce\Responser;
+namespace Damoscky\Ecommerce\Responser;
 
 use Illuminate\Http\JsonResponse;
 

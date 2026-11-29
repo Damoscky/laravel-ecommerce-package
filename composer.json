@@ -1,11 +1,11 @@
 {
-	"name": "sbscphp/ecommerce",
+	"name": "damoscky/ecommerce",
 	"description": "Adds the ecommerce package to package.app",
 	"type": "library",
 	"authors": [
 		{
-			"name": "Software Business Solution Consulting",
-			"email": "sbscphp@sbsc.net"
+			"name": "Damilola Akinwunmi",
+			"email": "akinwunmi.damilola@yahoo.com"
 		}
 	],
 	"require": {
@@ -15,21 +15,21 @@
 	},
 	"autoload": {
 		"psr-4": {
-			"SbscPackage\\Ecommerce\\": "src",
-			"SbscPackage\\Ecommerce\\Database\\": "database/"
+			"Damoscky\\Ecommerce\\": "src",
+			"Damoscky\\Ecommerce\\Database\\": "database/"
 		}
 	},
 	"repositories": [
 		{
 			"type": "vcs", 
-			"url":  "git@github.com:sbscphp/ecommerce.git"
+			"url":  "git@github.com:Damoscky/laravel-ecommerce-package.git"
 		}
 	 ],
 
 	"extra": {
 		"laravel": {
 			"providers": [
-				"SbscPackage\\Ecommerce\\EcommerceServiceProvider"
+				"Damoscky\\Ecommerce\\EcommerceServiceProvider"
 			]
 		}
 	}
