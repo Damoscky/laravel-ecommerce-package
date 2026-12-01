@@ -37,6 +37,15 @@ class EcommerceCategorySeeder extends Seeder
                 'is_active' => true,
                 'status' => 'Approved'
             ],
+            [
+                'slug' => 'groceries',
+                'name' => 'Groceries',
+                'short_description' => 'Shop fresh produce, everyday food items, beverages, and essential household groceries.',
+                'file_path' => '',
+                'created_by' => 1,
+                'is_active' => true,
+                'status' => 'Approved'
+            ],
         ];
 
 
@@ -58,6 +67,5 @@ class EcommerceCategorySeeder extends Seeder
                 ]);
             }
         }
-
     }
 }
