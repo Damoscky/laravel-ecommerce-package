@@ -55,6 +55,24 @@ class EcommerceCategorySeeder extends Seeder
                 'is_active' => true,
                 'status' => 'Approved'
             ],
+            [
+                'slug' => 'sports',
+                'name' => 'Sports',
+                'short_description' => '',
+                'file_path' => '',
+                'created_by' => 1,
+                'is_active' => true,
+                'status' => 'Approved'
+            ],
+            [
+                'slug' => 'books',
+                'name' => 'Books',
+                'short_description' => '',
+                'file_path' => '',
+                'created_by' => 1,
+                'is_active' => true,
+                'status' => 'Approved'
+            ],
         ];
 
 
