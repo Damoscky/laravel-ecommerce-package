@@ -46,6 +46,15 @@ class EcommerceCategorySeeder extends Seeder
                 'is_active' => true,
                 'status' => 'Approved'
             ],
+            [
+                'slug' => 'grocery',
+                'name' => 'Grocery',
+                'short_description' => '',
+                'file_path' => '',
+                'created_by' => 1,
+                'is_active' => true,
+                'status' => 'Approved'
+            ],
         ];
 
 
