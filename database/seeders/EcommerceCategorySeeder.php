@@ -38,9 +38,9 @@ class EcommerceCategorySeeder extends Seeder
                 'status' => 'Approved'
             ],
             [
-                'slug' => 'groceries',
-                'name' => 'Groceries',
-                'short_description' => 'Shop fresh produce, everyday food items, beverages, and essential household groceries.',
+                'slug' => 'furniture',
+                'name' => 'Furniture',
+                'short_description' => '',
                 'file_path' => '',
                 'created_by' => 1,
                 'is_active' => true,
