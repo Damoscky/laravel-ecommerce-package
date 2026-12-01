@@ -67,6 +67,5 @@ class EcommerceCategorySeeder extends Seeder
                 ]);
             }
         }
-
     }
 }
